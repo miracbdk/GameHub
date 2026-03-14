@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>GameHub</title>
+
+<style>
+body{
+font-family: Arial;
+background:#111;
+color:white;
+text-align:center;
+}
+
+h1{
+color:#00ffcc;
+}
+
+.games{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:20px;
+padding:20px;
+}
+
+.game{
+background:#222;
+padding:10px;
+border-radius:10px;
+}
+
+iframe{
+width:100%;
+height:300px;
+border:none;
+}
+</style>
+
+</head>
+
+<body>
+
+<h1>🎮 GameHub</h1>
+<p>Tarayıcıdan ücretsiz oyunlar</p>
+
+<div class="games">
+
+<div class="game">
+<h3>Flappy Bird</h3>
+<iframe src="https://flappybird.io"></iframe>
+</div>
+
+<div class="game">
+<h3>2048</h3>
+<iframe src="https://play2048.co"></iframe>
+</div>
+
+<div class="game">
+<h3>Tetris</h3>
+<iframe src="https://tetris.com/play-tetris"></iframe>
+</div>
+
+</div>
+
+</body>
+</html>
